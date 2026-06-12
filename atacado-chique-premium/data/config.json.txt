@@ -1,0 +1,5 @@
+{
+    "whatsapp": "(68) 99608-5551",
+    "endereco": "R. Floriano Peixoto, 796 - Centro, Rio Branco - AC, 69900-090",
+    "horario": "Seg-Sáb: 08:00 às 18:00"
+}

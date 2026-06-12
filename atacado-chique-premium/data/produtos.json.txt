@@ -1,0 +1,6 @@
+[
+    {"nome": "Roupas Femininas", "desc": "Moda atual com ótimo custo-benefício", "icone": "fa-tshirt"},
+    {"nome": "Roupas Íntimas", "desc": "Variedade e qualidade premium", "icone": "fa-briefcase"},
+    {"nome": "Vestuário Geral", "desc": "Ótimas opções para revenda", "icone": "fa-shopping-bag"},
+    {"nome": "Ofertas do Dia", "desc": "Preços imperdíveis!", "icone": "fa-fire"}
+]

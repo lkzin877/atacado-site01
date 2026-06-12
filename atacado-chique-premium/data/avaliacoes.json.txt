@@ -1,0 +1,5 @@
+[
+    {"cliente": "Josinete Pereira", "comentario": "Muito satisfeita com atendimento de Rayssa super indico", "data": "2024-01-15"},
+    {"cliente": "Ana Paula Souza", "comentario": "A melhor loja do estado do Acre", "data": "2024-01-20"},
+    {"cliente": "Catyanny Teixeira", "comentario": "Atendimento das meninas super atenciosa", "data": "2024-01-25"}
+]
